@@ -1,0 +1,365 @@
+{
+  "categories": [
+    {
+      "id": "eng",
+      "label": "Engine Failures",
+      "color": "red",
+      "type": "emergency"
+    },
+    {
+      "id": "fire",
+      "label": "Fire / Smoke",
+      "color": "red",
+      "type": "emergency"
+    },
+    {
+      "id": "drive",
+      "label": "Drive System Failures",
+      "color": "red",
+      "type": "emergency"
+    },
+    {
+      "id": "sys",
+      "label": "System Failures",
+      "color": "amber",
+      "type": "abnormal"
+    },
+    {
+      "id": "elec",
+      "label": "Electrical Power",
+      "color": "amber",
+      "type": "abnormal"
+    },
+    {
+      "id": "avionic",
+      "label": "Avionics & Displays",
+      "color": "amber",
+      "type": "abnormal"
+    }
+  ],
+  "procedures": [
+    {
+      "id": "fail-one-eng",
+      "category_id": "eng",
+      "title": "FAILURE OF ONE ENGINE",
+      "condition": "ENG OUT warning message. N1 below 35% and/or decreasing rapidly.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Collective",
+          "action": "REDUCE AS REQUIRED (maintain rotor RPM)"
+        },
+        {
+          "num": "2.",
+          "instruction": "Airspeed",
+          "action": "AS REQUIRED FOR SINGLE ENGINE FLIGHT"
+        },
+        {
+          "note": "Do not attempt to restart the engine if the cause is not ascertained."
+        },
+        {
+          "num": "3.",
+          "instruction": "ENG MODE switch (affected engine)",
+          "action": "OFF (full counterclockwise)"
+        },
+        {
+          "num": "4.",
+          "instruction": "Engine power lever (affected engine)",
+          "action": "OFF (full aft)"
+        },
+        {
+          "num": "5.",
+          "instruction": "ENG FUEL switch (affected engine)",
+          "action": "OFF"
+        },
+        {
+          "num": "6.",
+          "instruction": "Fuel pump (affected engine)",
+          "action": "OFF"
+        },
+        {
+          "num": "7.",
+          "instruction": "CROSS FEED switch",
+          "action": "CLOSED"
+        },
+        {
+          "num": "8.",
+          "instruction": "GEN switch (affected engine)",
+          "action": "OFF"
+        },
+        {
+          "num": "9.",
+          "instruction": "Land as soon as practical",
+          "action": "EXECUTE"
+        }
+      ]
+    },
+    {
+      "id": "fail-two-eng",
+      "category_id": "eng",
+      "title": "FAILURE OF TWO ENGINES",
+      "condition": "ENG 1 OUT and ENG 2 OUT warning messages. Rapidly decreasing Rotor RPM.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Collective",
+          "action": "REDUCE AS REQUIRED. Establish autorotation at 70-75 Kts."
+        },
+        {
+          "num": "2.",
+          "instruction": "Landing gear lever",
+          "action": "DOWN"
+        },
+        {
+          "num": "3.",
+          "instruction": "ENG 1 MODE and ENG 2 MODE switches",
+          "action": "OFF"
+        },
+        {
+          "num": "4.",
+          "instruction": "Engine power levers",
+          "action": "OFF"
+        },
+        {
+          "num": "5.",
+          "instruction": "ENG 1 FUEL and ENG 2 FUEL switches",
+          "action": "OFF"
+        },
+        {
+          "num": "6.",
+          "instruction": "Fuel pumps 1 and 2",
+          "action": "OFF"
+        },
+        {
+          "num": "7.",
+          "instruction": "CROSS FEED switch",
+          "action": "CLOSED"
+        },
+        {
+          "num": "8.",
+          "instruction": "GEN 1 and GEN 2 switches",
+          "action": "OFF"
+        },
+        {
+          "note": "Perform an autorotative landing. Flare at ~100-70 ft dependent on weight."
+        }
+      ]
+    },
+    {
+      "id": "eng-fire-flight",
+      "category_id": "fire",
+      "title": "ENGINE FIRE IN FLIGHT",
+      "condition": "ENG 1 (2) FIRE warning message and aural message.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Initiate immediately an emergency descent",
+          "action": "EXECUTE"
+        },
+        {
+          "num": "2.",
+          "instruction": "Collective",
+          "action": "DECREASE UNTIL TORQUE < 50%"
+        },
+        {
+          "note": "Shutdown the affected engine as follows:"
+        },
+        {
+          "num": "3.",
+          "instruction": "ENG MODE switch",
+          "action": "OFF"
+        },
+        {
+          "num": "4.",
+          "instruction": "Power lever",
+          "action": "OFF"
+        },
+        {
+          "num": "5.",
+          "instruction": "ENG FUEL switch",
+          "action": "OFF"
+        },
+        {
+          "num": "6.",
+          "instruction": "CROSSFEED switch",
+          "action": "CLOSED"
+        },
+        {
+          "num": "7.",
+          "instruction": "Fuel pump",
+          "action": "OFF"
+        },
+        {
+          "num": "8.",
+          "instruction": "GENerator",
+          "action": "OFF"
+        },
+        {
+          "note": "If the fire is extinguished (warning suppressed), land as soon as practical."
+        },
+        {
+          "note": "If fire is NOT extinguished, land as soon as possible. Abandon helicopter."
+        }
+      ]
+    },
+    {
+      "id": "tail-rotor-fail",
+      "category_id": "drive",
+      "title": "TAIL ROTOR FAILURE",
+      "condition": "Loss of yaw control, yaw to the right. Noise/vibration in tail section.",
+      "steps": [
+        {
+          "note": "If suspecting a failure in cruise:"
+        },
+        {
+          "num": "1.",
+          "instruction": "Altitude",
+          "action": "MAINTAIN"
+        },
+        {
+          "num": "2.",
+          "instruction": "Airspeed",
+          "action": "REDUCE TO 60 KIAS"
+        },
+        {
+          "num": "3.",
+          "instruction": "Collective",
+          "action": "RAISE SLOWLY to test antitorque demand"
+        },
+        {
+          "num": "4.",
+          "instruction": "Pedal control",
+          "action": "CHECK EFFECTIVENESS"
+        },
+        {
+          "note": "If complete loss confirmed, proceed to COMPLETE LOSS procedure (lower collective, reach suitable landing site)."
+        }
+      ]
+    },
+    {
+      "id": "hyd-loss",
+      "category_id": "sys",
+      "title": "PRESSURE LOSS IN N.1 MAIN HYDRAULIC SYSTEM",
+      "condition": "SERVO 1 caution message. Hardening of pedals.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Airspeed",
+          "action": "REDUCE GRADUALLY max 90 Kts / 25° bank"
+        },
+        {
+          "num": "2.",
+          "instruction": "Flight controls",
+          "action": "AVOID RAPID MOVEMENTS"
+        },
+        {
+          "num": "3.",
+          "instruction": "Failed servo hydraulic system",
+          "action": "OFF"
+        },
+        {
+          "note": "Land as soon as practical."
+        }
+      ]
+    },
+    {
+      "id": "elec-fail",
+      "category_id": "elec",
+      "title": "FAILURE OF BOTH GENERATORS",
+      "condition": "ELECTRICAL warning message.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "GEN 1 and 2",
+          "action": "RESET, THEN ON"
+        },
+        {
+          "note": "If both generators are inoperative, flight can be continued on battery for max 30 minutes with load shedding:"
+        },
+        {
+          "num": "2.",
+          "instruction": "Cockpit wander light (pilot)",
+          "action": "ON (at night)"
+        },
+        {
+          "num": "3.",
+          "instruction": "GEN BUS 1",
+          "action": "OFF"
+        },
+        {
+          "num": "4.",
+          "instruction": "GEN BUS 2",
+          "action": "OFF"
+        },
+        {
+          "num": "5.",
+          "instruction": "SAS 1 switch",
+          "action": "ON (SAS 1 OFF caution extinguished)"
+        }
+      ]
+    },
+    {
+      "id": "ids-fail",
+      "category_id": "avionic",
+      "title": "INTEGRATED DISPLAY SYSTEM FAILURE",
+      "condition": "EDU Blank or unusable.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Healthy EDU",
+          "action": "CHECK SET TO REVERSIONARY MODE"
+        },
+        {
+          "num": "2.",
+          "instruction": "ON/OFF switch on affected EDU",
+          "action": "OFF"
+        },
+        {
+          "note": "Proceed with flight and correct trouble before next flight."
+        }
+      ]
+    },
+    {
+      "id": "helipilot-fail",
+      "category_id": "avionic",
+      "title": "HELIPILOT MALFUNCTION",
+      "condition": "Repeated disturbances during pitch, roll, or yaw helipilot operation.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "Cyclic and collective",
+          "action": "HANDS ON"
+        },
+        {
+          "num": "2.",
+          "instruction": "Maximum Airspeed",
+          "action": "REDUCE BELOW 120 KIAS"
+        },
+        {
+          "num": "3.",
+          "instruction": "Maximum Rate of Climb",
+          "action": "500 FT/MIN"
+        },
+        {
+          "note": "Identify affected axis and disengage failed SAS."
+        }
+      ]
+    },
+    {
+      "id": "autotrim-fail",
+      "category_id": "avionic",
+      "title": "AUTOTRIM MALFUNCTION",
+      "condition": "Undesirable cyclic stick motion.",
+      "steps": [
+        {
+          "num": "1.",
+          "instruction": "AUTOTRIM switch",
+          "action": "OFF"
+        },
+        {
+          "note": "Maintain attitude control manually."
+        }
+      ]
+    }
+  ]
+}

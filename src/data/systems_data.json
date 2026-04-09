@@ -1,0 +1,42 @@
+[
+  {
+    "id": "powerplant",
+    "title": "Power Plant & Oil System",
+    "description": "The A109E is powered by two Pratt & Whitney Canada PW206C turboshaft engines. Each incorporates a single-stage centrifugal compressor and is controlled by a Fully Authority Digital Electronic Control (FADEC) with a mechanical backup (FMM).",
+    "details": [
+      { "key": "Modules", "val": "Turbomachinery and Reduction Gearbox" },
+      { "key": "Oil System", "val": "Dry-sump type. Normal pressure 1400-1550 psi. Transients up to 200 PSI allowed for 10 min." },
+      { "key": "Starting", "val": "Max TOT starting limit is 875°C. Starter disengages at 50% N1." }
+    ]
+  },
+  {
+    "id": "fuel",
+    "title": "Fuel System",
+    "description": "Storage consists of two main forward tanks and one main rear tank. A crossfeed valve allows fuel supply to both engines from a single tank.",
+    "details": [
+      { "key": "Caution", "val": "With crossfeed valve open, fuel contained in the lower tank (110 kg) is unusable." },
+      { "key": "Pumps", "val": "Two identical independent circuits. Pressure 7 to 25 psi." },
+      { "key": "Warning", "val": "FUEL LOW triggers at approx 15 mins remaining (both engines) or 6 mins (one tank)." }
+    ]
+  },
+  {
+    "id": "hydraulics",
+    "title": "Hydraulic Systems",
+    "description": "Two independent main systems (N.1 and N.2) supply flight controls. N.2 also powers the Utility Hydraulic System.",
+    "details": [
+      { "key": "N.1 System", "val": "Max 1550 psi. Boosts cyclic, collective, and tail rotor pedals." },
+      { "key": "N.2 System", "val": "Max 1550 psi. Boosts main rotor actuators and Utility system." },
+      { "key": "Utility System", "val": "Operates landing gear, wheel brakes, rotor brake, and nose gear lock. Runs off N.2 pressure." }
+    ]
+  },
+  {
+    "id": "electrical",
+    "title": "Electrical Power Systems",
+    "description": "Single wire circuit with common ground return. Features two starter-generators and two static DC to AC inverters.",
+    "details": [
+      { "key": "DC Power", "val": "28 V dc. Sourced by two generators and one battery." },
+      { "key": "AC Power", "val": "115 V ac and 26 V ac at 400 hz. Supplied by two 250 VA static inverters." },
+      { "key": "Battery", "val": "24 V, 27 Ah nickel-cadmium located in the nose." }
+    ]
+  }
+]

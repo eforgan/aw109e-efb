@@ -1,0 +1,49 @@
+{
+  "categories": [
+    { "id": "airspeeds", "title": "Airspeed Limitations (KIAS)" },
+    { "id": "powerplant", "title": "Power Plant (N1 / N2 / TOT)" },
+    { "id": "transmission", "title": "Transmission (Torque %)" },
+    { "id": "systems", "title": "Hydraulic & Electric Systems" }
+  ],
+  "limits": {
+    "airspeeds": [
+      { "item": "VNE (Power On)", "value": "A variable limit based on Altitude and OAT (See Fig 1-1). Max 168 KIAS.", "type": "red" },
+      { "item": "VNE (Power Off / OEI)", "value": "A variable limit based on Altitude and OAT (See Fig 1-2). Max 128 KIAS.", "type": "amber" },
+      { "item": "VLO (Max Landing Gear Operating)", "value": "120 KIAS", "type": "normal" },
+      { "item": "VLE (Max Landing Gear Extended)", "value": "120 KIAS", "type": "normal" },
+      { "item": "Minimum IFR airspeed", "value": "50 KIAS", "type": "normal" },
+      { "item": "Minimum IFR approach", "value": "55 KIAS", "type": "normal" }
+    ],
+    "powerplant": [
+      { "item": "N1 (Gas Generator) AEO Max Continuous", "value": "97.4%", "type": "normal" },
+      { "item": "N1 (Gas Generator) AEO Takeoff/Max", "value": "98.7%", "type": "amber" },
+      { "item": "N1 (Gas Generator) AEO Transient (20s)", "value": "103.4%", "type": "red" },
+      { "item": "N1 (Gas Generator) OEI Max Continuous", "value": "100.4%", "type": "normal" },
+      { "item": "N1 (Gas Generator) OEI 2.5 min / Max", "value": "102.4%", "type": "red" },
+      { "item": "N2 (Power Turbine) Power On Range", "value": "99% to 101%", "type": "normal" },
+      { "item": "N2 (Power Turbine) Power On Takeoff", "value": "101% to 102%", "type": "amber" },
+      { "item": "N2 (Power Turbine) Transient (20s)", "value": "112.4%", "type": "red" },
+      { "item": "TOT AEO Max Continuous", "value": "820 °C", "type": "normal" },
+      { "item": "TOT AEO Takeoff (5 min)", "value": "863 °C", "type": "amber" },
+      { "item": "TOT OEI Max Continuous", "value": "885 °C", "type": "amber" },
+      { "item": "TOT OEI 2.5 min", "value": "930 °C", "type": "red" }
+    ],
+    "transmission": [
+      { "item": "Torque (TRQ) AEO Max Continuous", "value": "100%", "type": "normal" },
+      { "item": "Torque (TRQ) AEO Transient (6 sec)", "value": "110%", "type": "red" },
+      { "item": "Torque (TRQ) OEI Max Continuous", "value": "124%", "type": "amber" },
+      { "item": "Torque (TRQ) OEI 2.5 min", "value": "142%", "type": "red" },
+      { "item": "Torque (TRQ) OEI Transient (6 sec)", "value": "156%", "type": "red" }
+    ],
+    "systems": [
+      { "item": "Main Hydraulic Pressure - Normal", "value": "1400 to 1550 psi", "type": "normal" },
+      { "item": "Main Hydraulic Pressure - Cautionary", "value": "1200 to 1400 psi", "type": "amber" },
+      { "item": "Main Hydraulic Pressure - Minimum", "value": "1200 psi", "type": "red" },
+      { "item": "Utility Hydraulic - Emergency Min Pressure", "value": "1140 psi", "type": "amber" },
+      { "item": "Generator Continuous Operation", "value": "0 to 160 A", "type": "normal" },
+      { "item": "Generator Transient (20s)", "value": "200 A", "type": "red" },
+      { "item": "Engine Oil Pressure", "value": "Varies by N1. Caution < 111 psi. Transient up to 200 psi.", "type": "amber" },
+      { "item": "Engine Oil Temperature Max", "value": "125 °C", "type": "red" }
+    ]
+  }
+}

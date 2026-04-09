@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pre-start",
+    "title": "ENGINE PRE-START CHECK",
+    "items": [
+      { "id": "ps-1", "challenge": "All switches", "response": "OFF or CLOSED" },
+      { "id": "ps-2", "challenge": "Pedals and seat", "response": "ADJUST" },
+      { "id": "ps-3", "challenge": "Seat belt", "response": "FASTEN AND ADJUST" },
+      { "id": "ps-4", "challenge": "Nose wheel lock", "response": "ON (lever up)" },
+      { "id": "ps-5", "challenge": "Parking brake", "response": "ON (pull out and turn)" },
+      { "id": "ps-6", "challenge": "Cyclic stick", "response": "CENTERED AND FRICTION ADJUSTED" },
+      { "id": "ps-7", "challenge": "Collective lever", "response": "FULL DOWN AND FRICTION ADJUSTED" },
+      { "id": "ps-8", "challenge": "Engine power levers", "response": "OFF (full aft)" },
+      { "id": "ps-9", "challenge": "ENG 1 and 2 MODE switches", "response": "OFF (fully counterclockwise)" },
+      { "id": "ps-10", "challenge": "External power (if used)", "response": "CONNECT" }
+    ]
+  },
+  {
+    "id": "eng-start",
+    "title": "NORMAL ENGINE START",
+    "items": [
+      { "id": "es-1", "challenge": "Rotor brake (if installed)", "response": "DISENGAGED (lever full forward)" },
+      { "id": "es-2", "challenge": "EDU 1", "response": "SELECT START PAGE" },
+      { "id": "es-3", "challenge": "ENG 1 MODE switch", "response": "IDLE" },
+      { "id": "es-4", "challenge": "Gas Producer (N1)", "response": "NOTE INCREASING / START LEGEND" },
+      { "id": "es-5", "challenge": "Engine temperature (TOT)", "response": "NOTE INCREASING AT LIGHT-OFF" },
+      { "id": "es-6", "challenge": "Engine oil pressure", "response": "CHECK" },
+      { "id": "es-7", "challenge": "Engine starter", "response": "DEACTIVATED WHEN N1 IS 50%" },
+      { "id": "es-8", "challenge": "Engine power turbine speed (N2)", "response": "CHECK STABILIZED AT IDLE 65%" }
+    ]
+  },
+  {
+    "id": "hover-takeoff",
+    "title": "HOVER TAKE-OFF",
+    "items": [
+      { "id": "ht-1", "challenge": "Collective pitch", "response": "INCREASE SLOWLY AND LIFT" },
+      { "id": "ht-2", "challenge": "Tail rotor pitch", "response": "APPLY AS NECESSARY" },
+      { "id": "ht-3", "challenge": "Flight instruments", "response": "CHECK" },
+      { "id": "ht-4", "challenge": "Engine instruments", "response": "WITHIN LIMITS" },
+      { "id": "ht-5", "challenge": "Main hydraulic system instruments", "response": "WITHIN LIMITS" },
+      { "id": "ht-6", "challenge": "Utility hydraulic system instruments", "response": "WITHIN LIMITS" }
+    ]
+  }
+]
